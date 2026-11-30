@@ -4,6 +4,23 @@
 
 ![Metrics](github-metrics.svg)
 
+### ✦ Selected Work
+
+<p>
+<a href="https://github.com/babushkai/shaltaiboltai"><img src="images/projects/shaltaiboltai.svg" width="49%" alt="shaltaiboltai" /></a>
+<a href="https://github.com/babushkai/neuralnetwork"><img src="images/projects/neuralnetwork.svg" width="49%" alt="neuralnetwork" /></a>
+</p>
+
+<p>
+<a href="https://github.com/babushkai/internal-developer-platform"><img src="images/projects/internal-developer-platform.svg" width="49%" alt="internal-developer-platform" /></a>
+<a href="https://github.com/babushkai/lofi-night"><img src="images/projects/lofi-night.svg" width="49%" alt="lofi-night" /></a>
+</p>
+
+<p>
+<a href="https://github.com/babushkai/system-design-patterns"><img src="images/projects/system-design-patterns.svg" width="49%" alt="system-design-patterns" /></a>
+<a href="https://github.com/babushkai/claude-code-config"><img src="images/projects/claude-code-config.svg" width="49%" alt="claude-code-config" /></a>
+</p>
+
 ### 📚 Currently Reading
 
 <a href="https://openlibrary.org/isbn/1492053740"><img src="https://covers.openlibrary.org/b/isbn/1492053740-M.jpg" width="100" /></a>
