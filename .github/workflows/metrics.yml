@@ -39,5 +39,9 @@ jobs:
           plugin_languages_sections: most-used
           plugin_languages_threshold: 0%
 
+          # Featured projects, rendered in the same classic style
+          plugin_repositories: yes
+          plugin_repositories_featured: shaltaiboltai, neuralnetwork, internal-developer-platform, lofi-night, system-design-patterns, claude-code-config
+
           filename: github-metrics.svg
           output_action: commit
